@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="570" height="476" viewBox="0 0 570 476">
+<rect width="570" height="476" rx="16" fill="#101b2d"/>
+<g font-family="system-ui,sans-serif">
+<text x="30" y="34" fill="#f1f5f9" font-size="23" font-weight="bold">Waypoint Patrol · ROS 2</text>
+<text x="30" y="55" fill="#a4b5cc" font-size="13">Synthetic occupancy grid · three task triggers · no robot required</text>
+<rect x="30.0" y="350.0" width="34" height="34" fill="#314760"/>
+<rect x="65.0" y="350.0" width="34" height="34" fill="#314760"/>
+<rect x="100.0" y="350.0" width="34" height="34" fill="#314760"/>
+<rect x="135.0" y="350.0" width="34" height="34" fill="#314760"/>
+<rect x="170.0" y="350.0" width="34" height="34" fill="#314760"/>
+<rect x="205.0" y="350.0" width="34" height="34" fill="#314760"/>
+<rect x="240.0" y="350.0" width="34" height="34" fill="#314760"/>
+<rect x="275.0" y="350.0" width="34" height="34" fill="#314760"/>
+<rect x="310.0" y="350.0" width="34" height="34" fill="#314760"/>
+<rect x="345.0" y="350.0" width="34" height="34" fill="#314760"/>
+<rect x="380.0" y="350.0" width="34" height="34" fill="#314760"/>
+<rect x="415.0" y="350.0" width="34" height="34" fill="#314760"/>
+<rect x="30.0" y="315.0" width="34" height="34" fill="#314760"/>
+<rect x="65.0" y="315.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="100.0" y="315.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="135.0" y="315.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="170.0" y="315.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="205.0" y="315.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="240.0" y="315.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="275.0" y="315.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="310.0" y="315.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="345.0" y="315.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="380.0" y="315.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="415.0" y="315.0" width="34" height="34" fill="#314760"/>
+<rect x="30.0" y="280.0" width="34" height="34" fill="#314760"/>
+<rect x="65.0" y="280.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="100.0" y="280.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="135.0" y="280.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="170.0" y="280.0" width="34" height="34" fill="#314760"/>
+<rect x="205.0" y="280.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="240.0" y="280.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="275.0" y="280.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="310.0" y="280.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="345.0" y="280.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="380.0" y="280.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="415.0" y="280.0" width="34" height="34" fill="#314760"/>
+<rect x="30.0" y="245.0" width="34" height="34" fill="#314760"/>
+<rect x="65.0" y="245.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="100.0" y="245.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="135.0" y="245.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="170.0" y="245.0" width="34" height="34" fill="#314760"/>
+<rect x="205.0" y="245.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="240.0" y="245.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="275.0" y="245.0" width="34" height="34" fill="#314760"/>
+<rect x="310.0" y="245.0" width="34" height="34" fill="#314760"/>
+<rect x="345.0" y="245.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="380.0" y="245.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="415.0" y="245.0" width="34" height="34" fill="#314760"/>
+<rect x="30.0" y="210.0" width="34" height="34" fill="#314760"/>
+<rect x="65.0" y="210.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="100.0" y="210.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="135.0" y="210.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="170.0" y="210.0" width="34" height="34" fill="#314760"/>
+<rect x="205.0" y="210.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="240.0" y="210.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="275.0" y="210.0" width="34" height="34" fill="#314760"/>
+<rect x="310.0" y="210.0" width="34" height="34" fill="#314760"/>
+<rect x="345.0" y="210.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="380.0" y="210.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="415.0" y="210.0" width="34" height="34" fill="#314760"/>
+<rect x="30.0" y="175.0" width="34" height="34" fill="#314760"/>
+<rect x="65.0" y="175.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="100.0" y="175.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="135.0" y="175.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="170.0" y="175.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="205.0" y="175.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="240.0" y="175.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="275.0" y="175.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="310.0" y="175.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="345.0" y="175.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="380.0" y="175.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="415.0" y="175.0" width="34" height="34" fill="#314760"/>
+<rect x="30.0" y="140.0" width="34" height="34" fill="#314760"/>
+<rect x="65.0" y="140.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="100.0" y="140.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="135.0" y="140.0" width="34" height="34" fill="#314760"/>
+<rect x="170.0" y="140.0" width="34" height="34" fill="#314760"/>
+<rect x="205.0" y="140.0" width="34" height="34" fill="#314760"/>
+<rect x="240.0" y="140.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="275.0" y="140.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="310.0" y="140.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="345.0" y="140.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="380.0" y="140.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="415.0" y="140.0" width="34" height="34" fill="#314760"/>
+<rect x="30.0" y="105.0" width="34" height="34" fill="#314760"/>
+<rect x="65.0" y="105.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="100.0" y="105.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="135.0" y="105.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="170.0" y="105.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="205.0" y="105.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="240.0" y="105.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="275.0" y="105.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="310.0" y="105.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="345.0" y="105.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="380.0" y="105.0" width="34" height="34" fill="#e6eef6"/>
+<rect x="415.0" y="105.0" width="34" height="34" fill="#314760"/>
+<rect x="30.0" y="70.0" width="34" height="34" fill="#314760"/>
+<rect x="65.0" y="70.0" width="34" height="34" fill="#314760"/>
+<rect x="100.0" y="70.0" width="34" height="34" fill="#314760"/>
+<rect x="135.0" y="70.0" width="34" height="34" fill="#314760"/>
+<rect x="170.0" y="70.0" width="34" height="34" fill="#314760"/>
+<rect x="205.0" y="70.0" width="34" height="34" fill="#314760"/>
+<rect x="240.0" y="70.0" width="34" height="34" fill="#314760"/>
+<rect x="275.0" y="70.0" width="34" height="34" fill="#314760"/>
+<rect x="310.0" y="70.0" width="34" height="34" fill="#314760"/>
+<rect x="345.0" y="70.0" width="34" height="34" fill="#314760"/>
+<rect x="380.0" y="70.0" width="34" height="34" fill="#314760"/>
+<rect x="415.0" y="70.0" width="34" height="34" fill="#314760"/>
+<polyline points="78.5,328.5 113.5,328.5 148.5,328.5 183.5,328.5 218.5,328.5 253.5,328.5 288.5,328.5 323.5,328.5 358.5,328.5 358.5,293.5" fill="none" stroke="#087e91" stroke-width="3" stroke-linejoin="round"/>
+<text x="30" y="409" fill="#e6eef6" font-size="14">01  A  ·  inspect door</text>
+<polyline points="362.5,297.5 362.5,262.5 362.5,227.5 362.5,192.5 327.5,192.5 292.5,192.5 257.5,192.5 222.5,192.5 187.5,192.5 152.5,192.5 117.5,192.5" fill="none" stroke="#c45b14" stroke-width="3" stroke-linejoin="round"/>
+<text x="30" y="431" fill="#e6eef6" font-size="14">02  B  ·  sample environment</text>
+<polyline points="121.5,196.5 156.5,196.5 191.5,196.5 226.5,196.5 261.5,196.5 296.5,196.5 331.5,196.5 366.5,196.5 401.5,196.5 401.5,161.5 401.5,126.5" fill="none" stroke="#7048c5" stroke-width="3" stroke-linejoin="round"/>
+<text x="30" y="453" fill="#e6eef6" font-size="14">03  C  ·  check dock</text>
+<circle cx="82.5" cy="332.5" r="12" fill="#102137" stroke="#fff" stroke-width="1.5"/>
+<text x="82.5" y="336.5" fill="#fff" text-anchor="middle" font-size="12">S</text>
+<circle cx="362.5" cy="297.5" r="12" fill="#102137" stroke="#fff" stroke-width="1.5"/>
+<text x="362.5" y="301.5" fill="#fff" text-anchor="middle" font-size="12">A</text>
+<circle cx="117.5" cy="192.5" r="12" fill="#102137" stroke="#fff" stroke-width="1.5"/>
+<text x="117.5" y="196.5" fill="#fff" text-anchor="middle" font-size="12">B</text>
+<circle cx="397.5" cy="122.5" r="12" fill="#102137" stroke="#fff" stroke-width="1.5"/>
+<text x="397.5" y="126.5" fill="#fff" text-anchor="middle" font-size="12">C</text>
+</g></svg>
